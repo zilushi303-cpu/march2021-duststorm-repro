@@ -17,7 +17,7 @@ All data used in this project are public. No unpublished or third-party data are
 
 ## Figures
 
-_To be added._
+**Fig. 1** — ERA5 mean sea level pressure (contours, hPa) and 850 hPa wind vectors at 00 UTC on 14 and 15 March 2021. The Mongolian cyclone centre (red cross; minimum MSLP ≈ 985 hPa) moved eastward from about (111°E, 54°N) on 14 March to (119°E, 50°N) on 15 March, with a much tighter pressure gradient and strong winds over northern China on the 15th.
 
 ## How to reproduce
 
