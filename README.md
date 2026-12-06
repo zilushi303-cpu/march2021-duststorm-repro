@@ -18,8 +18,11 @@ All data used in this project are public. No unpublished or third-party data are
 ## Figures
 
 **Fig. 1** — ERA5 mean sea level pressure (contours, hPa) and 850 hPa wind vectors at 00 UTC on 14 and 15 March 2021. The Mongolian cyclone centre (red cross; minimum MSLP ≈ 985 hPa) moved eastward from about (111°E, 54°N) on 14 March to (119°E, 50°N) on 15 March, with a much tighter pressure gradient and strong winds over northern China on the 15th.
-
+<img width="2600" height="1100" alt="fig1_winds" src="https://github.com/user-attachments/assets/2779706b-f2c7-4d7c-9e47-c949b6b19859" />
 **Fig. 2** — MODIS MAIAC AOD at 0.55 µm (MCD19A2CMG v6.1), 13–16 March 2021. AOD stayed low on 13–14 March. On 15 March a saturated band (AOD ≥ 3) stretched from Inner Mongolia across northern China to the Beijing area; on 16 March the plume over northern China weakened while the Tarim Basin and Inner Mongolia source regions remained active. White areas are missing retrievals (cloud / fill values).
+<img width="2200" height="1600" alt="fig2_aod" src="https://github.com/user-attachments/assets/e4b777da-b28a-4e64-91a7-8c12d40b3d4a" />
+**Fig. 3** — Daily regional-mean AOD over northern China (100–125°E, 35–45°N), computed from the same MCD19A2CMG files for 13–20 March 2021. The regional mean stays at background level (0.44–0.46) on 13–14 March, peaks at 1.05 on 15 March, declines over 16–17 March with a secondary elevation on 18 March (0.90), and returns to background by 19–20 March — a one-day spike sitting exactly on the storm day.
+<img width="1900" height="960" alt="fig3_aod_series" src="https://github.com/user-attachments/assets/78ff08e4-8e59-4b79-b615-60291574df7a" />
 
 ## How to reproduce
 
