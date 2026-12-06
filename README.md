@@ -23,7 +23,10 @@ All data used in this project are public. No unpublished or third-party data are
 
 ## How to reproduce
 
-_To be added._
+- Python packages: numpy, matplotlib, pyhdf (figures 2–3), xarray and netCDF4 (figure 1).
+- Figure 1: ERA5 data (mean sea level pressure, u/v wind at 850 hPa) from the Copernicus Climate Data Store, 14–15 March 2021.
+- Figures 2–3: MODIS MCD19A2CMG v6.1 daily files from NASA Earthdata Search, 13–20 March 2021, renamed aod_0313.hdf … aod_0320.hdf and placed in the data folder the scripts point to.
+- Coastlines in figures 1–2: Natural Earth 110 m coastline (ne_110m_coastline.geojson), placed in the same data folder.
 
 ## What I found vs. the reference study
 
