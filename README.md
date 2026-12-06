@@ -27,8 +27,15 @@ _To be added._
 
 ## What I found vs. the reference study
 
-_To be added._
+This reproduction captures the 15 March 2021 mega dust storm in the same sequence the reference study (Gui et al. 2022, *Atmospheric Chemistry and Physics* 22:7905–7932) describes.
+
+- **Synoptic driver (Fig. 1).** A Mongolian cyclone deepens and moves east: its centre sits near (111°E, 54°N) on 14 March and near (119°E, 50°N) on 15 March, with minimum mean sea level pressure ≈ 985 hPa on both days. On the 15th the pressure gradient tightens sharply and strong winds cover northern China — the cyclone + cold-high setup the reference study identifies as the driver of the event.
+- **Dust plume (Fig. 2).** MODIS MAIAC AOD stays low on 13–14 March. On 15 March a saturated band (AOD ≥ 3) stretches from Inner Mongolia across northern China to the Beijing area. On 16 March the plume over northern China weakens while the Tarim Basin and Inner Mongolia source regions remain active.
+- **Timing (Fig. 3).** Regional-mean AOD over northern China (100–125°E, 35–45°N) sits at background level (≈ 0.44–0.46) on 13–14 March, peaks on 15 March (mean AOD ≈ 1.05), declines over 16–17 March with a secondary elevation on 18 March (≈ 0.90), and is back to background by 19–20 March — consistent with the one-day build-up the reference study reports: no dust transport visible on the 14th, a full plume on the 15th.
+- **Comparison with the reference study.** The reference study reports a 15 March daily-mean PM10 peak of 7,058 µg/m³ and a dust plume lifted to 4–8 km, driven by the Mongolian cyclone with surface winds of 30–40 m/s. The reproduction reproduces the timing, the cyclone track and the plume geography with public data alone; PM10 was not reproduced because no public daily station series was used.
 
 ## Limitations
 
-This is a reproduction study only. It makes no new claim about the drivers of the event beyond what the reference study has established.
+- MAIAC AOD retrievals can fail under the thickest dust, so the 15 March map may understate AOD where the plume is densest (white areas are missing retrievals).
+- The cyclone's ERA5 minimum pressure (≈ 985 hPa) is a reanalysis value; model-based estimates differ (e.g. a CAMx simulation in Wang et al. 2022 gives ≈ 978 hPa), so the absolute minimum is not directly comparable across studies.
+- No claim of new findings: this is a reproduction of an existing event with public data.
